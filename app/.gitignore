@@ -1,0 +1,7 @@
+build
+/build
+.cxx
+build/
+build/intermediates/apk/debug/app-debug.apk
+build/intermediates/assets/debug/mergeDebugAssets/models/tinyllama.gguf
+build/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/models/tinyllama.gguf.jar

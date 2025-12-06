@@ -1,0 +1,8 @@
+.idea
+.gradle
+app/src/main/assets/models/tinyllama.gguf
+build
+app/build/
+app/build/intermediates/apk/debug/app-debug.apk
+app/build/intermediates/assets/debug/mergeDebugAssets/models/tinyllama.gguf
+app/build/intermediates/compressed_assets/debug/compressDebugAssets/out/assets/models/tinyllama.gguf.jar
